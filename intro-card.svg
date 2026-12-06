@@ -1,1 +1,213 @@
 
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="320"
+     viewBox="0 0 1000 320">
+
+  <defs>
+    <!-- Background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101329"/>
+      <stop offset="55%" stop-color="#292044"/>
+      <stop offset="100%" stop-color="#654363"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#e5a18e" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#e5a18e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Astronaut suit -->
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0eb"/>
+      <stop offset="100%" stop-color="#c49ab9"/>
+    </linearGradient>
+
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#51466f"/>
+      <stop offset="100%" stop-color="#17172f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="320" rx="18" fill="url(#bg)"/>
+  <ellipse cx="850" cy="270" rx="330" ry="220" fill="url(#glow)"/>
+
+  <!-- Stars -->
+  <g fill="#f5d9e8" opacity=".8">
+    <circle cx="55" cy="48" r="1.5"/>
+    <circle cx="190" cy="295" r="1"/>
+    <circle cx="880" cy="35" r="1.5"/>
+    <circle cx="955" cy="180" r="1"/>
+    <circle cx="730" cy="25" r="1"/>
+    <circle cx="400" cy="290" r="1.2"/>
+    <circle cx="965" cy="75" r="1.4"/>
+  </g>
+
+  <!-- Terminal window -->
+  <rect x="90" y="38" width="820" height="244" rx="14"
+        fill="#111426" fill-opacity=".9"
+        stroke="#c49ab9" stroke-opacity=".5"/>
+
+  <path d="M90 78 H910"
+        stroke="#c49ab9" stroke-opacity=".3"/>
+
+  <!-- Window controls -->
+  <circle cx="116" cy="58" r="5" fill="#e5a18e"/>
+  <circle cx="136" cy="58" r="5" fill="#c49ab9"/>
+  <circle cx="156" cy="58" r="5" fill="#8d9bc8"/>
+
+  <text x="500" y="63" text-anchor="middle"
+        fill="#b9a9c8" font-size="12"
+        font-family="monospace" letter-spacing="2">
+    ABOUT_ME.md
+  </text>
+
+  <!-- Introduction -->
+  <text x="130" y="119" fill="#e5a18e"
+        font-size="15" font-family="monospace">
+    &lt;Welcome to my little corner of GitHub!&gt;
+  </text>
+
+  <text x="130" y="157" fill="#f5eaf4"
+        font-size="27" font-weight="bold"
+        font-family="monospace">
+    Hey, I'm Arshya!
+  </text>
+
+  <!-- Current role first -->
+  <text x="130" y="187" fill="#d8b8d9"
+        font-size="14" font-family="monospace">
+    Data Engineering Co-op @ RBC
+  </text>
+
+  <!-- Separator -->
+  <circle cx="344" cy="182" r="2.5" fill="#e5a18e"/>
+
+  <!-- Education second -->
+  <text x="360" y="187" fill="#d8b8d9"
+        font-size="14" font-family="monospace">
+    Computer Science @ York University
+  </text>
+
+  <path d="M130 205 H870"
+        stroke="#c49ab9" stroke-opacity=".25"/>
+
+  <!-- Tagline -->
+  <text x="130" y="238" fill="#d8c6df"
+        font-size="15" font-family="monospace">
+    Curious about how things work,
+  </text>
+
+  <text x="130" y="261" fill="#d8c6df"
+        font-size="15" font-family="monospace">
+    excited about what I can build.
+  </text>
+
+  <text x="870" y="261" text-anchor="end"
+        fill="#e5a18e" font-size="13"
+        font-family="monospace">
+    // keep building ✦
+  </text>
+
+  <!-- Floating astronaut -->
+  <g>
+    <!-- Gentle floating motion -->
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="0 0; 0 -9; 0 0; 0 9; 0 0"
+      dur="8s"
+      repeatCount="indefinite"/>
+
+    <!-- Gentle rotation -->
+    <animateTransform
+      attributeName="transform"
+      additive="sum"
+      type="rotate"
+      values="-6 858 160; 5 858 160; -6 858 160"
+      dur="12s"
+      repeatCount="indefinite"/>
+
+    <!-- Backpack -->
+    <rect x="868" y="145" width="17" height="29" rx="7"
+          fill="#a98bbd"
+          stroke="#f4dce9" stroke-width="1.5"/>
+
+    <!-- Body -->
+    <path d="M844 158 Q849 146 860 150
+             L872 163 L869 187
+             Q858 196 844 185 Z"
+          fill="url(#suit)"
+          stroke="#f4dce9" stroke-width="1.5"/>
+
+    <!-- Left leg -->
+    <path d="M850 184 L848 198
+             Q847 205 854 205
+             Q860 205 860 198
+             L862 188"
+          fill="url(#suit)"
+          stroke="#f4dce9" stroke-width="1.5"
+          stroke-linejoin="round"/>
+
+    <!-- Right leg -->
+    <path d="M862 188 L864 198
+             Q864 205 871 205
+             Q877 205 874 198
+             L869 184"
+          fill="url(#suit)"
+          stroke="#f4dce9" stroke-width="1.5"
+          stroke-linejoin="round"/>
+
+    <!-- Left arm -->
+    <path d="M846 158 L829 170
+             Q824 176 830 181
+             Q836 184 842 177
+             L853 169"
+          fill="url(#suit)"
+          stroke="#f4dce9" stroke-width="1.5"/>
+
+    <!-- Right arm -->
+    <path d="M869 158 L884 145
+             Q890 140 894 146
+             Q897 153 890 158
+             L876 170"
+          fill="url(#suit)"
+          stroke="#f4dce9" stroke-width="1.5"/>
+
+    <!-- Helmet -->
+    <circle cx="858" cy="135" r="25"
+            fill="url(#suit)"
+            stroke="#f5d9e8" stroke-width="2"/>
+
+    <ellipse cx="858" cy="135" rx="18" ry="17"
+             fill="url(#visor)"
+             stroke="#d8b8d9" stroke-width="1.5"/>
+
+    <!-- Visor reflections -->
+    <circle cx="851" cy="128" r="3"
+            fill="#f5d9e8" opacity=".8"/>
+
+    <circle cx="865" cy="141" r="2"
+            fill="#e5a18e"/>
+
+    <!-- Chest panel -->
+    <rect x="850" y="161" width="14" height="10" rx="3"
+          fill="#a98bbd"
+          stroke="#f5d9e8" stroke-width="1"/>
+
+    <circle cx="857" cy="166" r="2" fill="#e5a18e"/>
+  </g>
+
+  <!-- Twinkling sparkle -->
+  <path d="M920 112 L923 120 L931 123
+           L923 126 L920 134 L917 126
+           L909 123 L917 120 Z"
+        fill="#e5a18e">
+    <animate
+      attributeName="opacity"
+      values=".3;1;.3"
+      dur="3s"
+      repeatCount="indefinite"/>
+  </path>
+
+</svg>
