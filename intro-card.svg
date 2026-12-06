@@ -68,25 +68,19 @@
     &lt;Welcome to my little corner of GitHub!&gt;
   </text>
 
-  <text x="130" y="157" fill="#f5eaf4"
-        font-size="27" font-weight="bold"
-        font-family="monospace">
-    Hey, I'm Arshya!
-  </text>
+
 
   <!-- Current role -->
-  <text x="130" y="187" fill="#d8b8d9"
+  <text x="130" y="149" fill="#d8b8d9"
         font-size="13" font-family="monospace">
-    Data Engineering Co-op @ RBC
+    Role: Data Engineering Co-op @ RBC
   </text>
 
-  <!-- Separator: positioned after first label -->
-  <circle cx="385" cy="182" r="2.5" fill="#e5a18e"/>
 
   <!-- University -->
-  <text x="405" y="187" fill="#d8b8d9"
+  <text x="130" y="179" fill="#d8b8d9"
         font-size="13" font-family="monospace">
-    CS @ York University
+    School: CS @ York University
   </text>
 
   <path d="M130 205 H870" stroke="#c49ab9" stroke-opacity=".25"/>
