@@ -74,23 +74,22 @@
     Hey, I'm Arshya!
   </text>
 
-  <!-- Current role first -->
+  <!-- Current role -->
   <text x="130" y="187" fill="#d8b8d9"
-        font-size="14" font-family="monospace">
+        font-size="13" font-family="monospace">
     Data Engineering Co-op @ RBC
   </text>
 
-  <!-- Separator -->
-  <circle cx="344" cy="182" r="2.5" fill="#e5a18e"/>
+  <!-- Separator: positioned after first label -->
+  <circle cx="385" cy="182" r="2.5" fill="#e5a18e"/>
 
-  <!-- Education second -->
-  <text x="360" y="187" fill="#d8b8d9"
-        font-size="14" font-family="monospace">
-    Computer Science @ York University
+  <!-- University -->
+  <text x="405" y="187" fill="#d8b8d9"
+        font-size="13" font-family="monospace">
+    CS @ York University
   </text>
 
-  <path d="M130 205 H870"
-        stroke="#c49ab9" stroke-opacity=".25"/>
+  <path d="M130 205 H870" stroke="#c49ab9" stroke-opacity=".25"/>
 
   <!-- Tagline -->
   <text x="130" y="238" fill="#d8c6df"
@@ -111,11 +110,11 @@
 
   <!-- Floating astronaut -->
   <g>
-    <!-- Gentle floating motion -->
+    <!-- Gentle floating -->
     <animateTransform
       attributeName="transform"
       type="translate"
-      values="0 0; 0 -9; 0 0; 0 9; 0 0"
+      values="0 0; 0 -8; 0 0; 0 8; 0 0"
       dur="8s"
       repeatCount="indefinite"/>
 
@@ -124,55 +123,65 @@
       attributeName="transform"
       additive="sum"
       type="rotate"
-      values="-6 858 160; 5 858 160; -6 858 160"
+      values="-5 858 160; 5 858 160; -5 858 160"
       dur="12s"
       repeatCount="indefinite"/>
 
-    <!-- Backpack -->
-    <rect x="868" y="145" width="17" height="29" rx="7"
-          fill="#a98bbd"
-          stroke="#f4dce9" stroke-width="1.5"/>
+    <!-- Visible backpack behind body -->
+    <rect x="866" y="150" width="24" height="38" rx="8"
+          fill="#9b78b4"
+          stroke="#f5d9e8" stroke-width="2"/>
+
+    <rect x="871" y="155" width="14" height="27" rx="5"
+          fill="#c49ab9" opacity=".9"/>
+
+    <!-- Backpack side detail -->
+    <path d="M889 158 Q895 160 894 168 L894 178 Q894 183 889 184"
+          fill="none" stroke="#f5d9e8" stroke-width="2"/>
 
     <!-- Body -->
-    <path d="M844 158 Q849 146 860 150
-             L872 163 L869 187
+    <path d="M844 157 Q850 146 861 150
+             Q873 154 873 168 L869 188
              Q858 196 844 185 Z"
           fill="url(#suit)"
-          stroke="#f4dce9" stroke-width="1.5"/>
+          stroke="#f4dce9" stroke-width="1.7"/>
 
-    <!-- Left leg -->
-    <path d="M850 184 L848 198
-             Q847 205 854 205
-             Q860 205 860 198
-             L862 188"
+  <!-- Left leg -->
+<path d="M850 184
+             Q846 193 845 201
+             Q844 208 851 209
+             Q858 209 859 202
+             L862 190"
           fill="url(#suit)"
-          stroke="#f4dce9" stroke-width="1.5"
+          stroke="#f4dce9" stroke-width="1.7"
           stroke-linejoin="round"/>
 
-    <!-- Right leg -->
-    <path d="M862 188 L864 198
-             Q864 205 871 205
-             Q877 205 874 198
+
+<!-- Right leg -->
+ <path d="M862 190
+             Q865 198 867 203
+             Q869 210 876 208
+             Q882 206 878 200
              L869 184"
           fill="url(#suit)"
-          stroke="#f4dce9" stroke-width="1.5"
+          stroke="#f4dce9" stroke-width="1.7"
           stroke-linejoin="round"/>
-
+       
     <!-- Left arm -->
-    <path d="M846 158 L829 170
-             Q824 176 830 181
-             Q836 184 842 177
-             L853 169"
+    <path d="M846 158 L830 169
+             Q824 175 830 181
+             Q836 185 842 177
+             L853 168"
           fill="url(#suit)"
-          stroke="#f4dce9" stroke-width="1.5"/>
+          stroke="#f4dce9" stroke-width="1.7"/>
 
     <!-- Right arm -->
-    <path d="M869 158 L884 145
-             Q890 140 894 146
-             Q897 153 890 158
-             L876 170"
+    <path d="M870 158 L884 145
+             Q891 140 895 147
+             Q898 153 891 159
+             L876 171"
           fill="url(#suit)"
-          stroke="#f4dce9" stroke-width="1.5"/>
+          stroke="#f4dce9" stroke-width="1.7"/>
 
     <!-- Helmet -->
     <circle cx="858" cy="135" r="25"
@@ -186,7 +195,6 @@
     <!-- Visor reflections -->
     <circle cx="851" cy="128" r="3"
             fill="#f5d9e8" opacity=".8"/>
-
     <circle cx="865" cy="141" r="2"
             fill="#e5a18e"/>
 
@@ -194,7 +202,6 @@
     <rect x="850" y="161" width="14" height="10" rx="3"
           fill="#a98bbd"
           stroke="#f5d9e8" stroke-width="1"/>
-
     <circle cx="857" cy="166" r="2" fill="#e5a18e"/>
   </g>
 
@@ -203,11 +210,10 @@
            L923 126 L920 134 L917 126
            L909 123 L917 120 Z"
         fill="#e5a18e">
-    <animate
-      attributeName="opacity"
-      values=".3;1;.3"
-      dur="3s"
-      repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             values=".3;1;.3"
+             dur="3s"
+             repeatCount="indefinite"/>
   </path>
 
 </svg>
